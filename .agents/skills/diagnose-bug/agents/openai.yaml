@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose bug"
+  short_description: "Diagnose failures from a reproduction"
+  default_prompt: "Use $diagnose-bug to reproduce and diagnose this failure."

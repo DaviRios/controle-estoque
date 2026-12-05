@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discover project"
+  short_description: "Map the project before proposing changes"
+  default_prompt: "Use $discover-project to map the project before proposing changes."

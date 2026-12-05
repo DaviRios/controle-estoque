@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan next task"
+  short_description: "Plan an ordered backlog item with evidence"
+  default_prompt: "Use $plan-next-task to plan the next eligible backlog item."

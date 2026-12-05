@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement slice"
+  short_description: "Implement an approved, verifiable slice"
+  default_prompt: "Use $implement-slice to implement this approved slice with evidence."

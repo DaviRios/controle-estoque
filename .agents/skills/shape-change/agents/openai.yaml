@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shape change"
+  short_description: "Turn decisions into a specification"
+  default_prompt: "Use $shape-change to turn this decision into an implementable specification."

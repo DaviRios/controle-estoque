@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review change"
+  short_description: "Review standards, intent, and tests"
+  default_prompt: "Use $review-change to review this change against the baseline and specification."

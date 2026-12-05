@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#15101d">
+    <title>Controle de Estoque</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/dashboard.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="brand" href="/" aria-label="Controle de Estoque, início">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          Controle de Estoque
+        </a>
+        <div class="topbar-actions">
+          <span id="connection" class="connection" role="status" data-state="loading">Conectando</span>
+          <a class="docs" href="/docs/">Documentação <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <h1 id="page-title">Duas compras.<br><em>Uma unidade.</em></h1>
+          <p>Dispare duas compras em paralelo e acompanhe o saldo e os pedidos gravados no PostgreSQL.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+          <div class="orbit orbit-tilt"></div>
+          <i class="orb orb-cyan"></i><i class="orb orb-pink"></i><i class="orb orb-gold"></i>
+          <i class="center-gem"></i>
+        </div>
+      </section>
+
+      <dl class="metrics" aria-label="Estado do produto">
+        <div class="metric"><dt>Unidades em estoque</dt><dd id="stock">—</dd></div>
+        <div class="metric"><dt>Pedidos gravados</dt><dd id="order-count">—</dd></div>
+        <div class="metric"><dt>Tentativas na última rodada</dt><dd id="attempt-count">—</dd></div>
+      </dl>
+
+      <div class="workspace">
+        <section class="panel" aria-labelledby="scenario-heading">
+          <h2 id="scenario-heading">Cenário de teste</h2>
+          <button id="create-demo" type="button" class="secondary" disabled>Preparar iPhone com 1 unidade</button>
+          <div class="field">
+            <label for="product">Produto selecionado</label>
+            <select id="product" disabled><option value="">Nenhum produto</option></select>
+          </div>
+          <button id="run-race" type="button" class="primary" disabled>Disparar 2 compras</button>
+          <div class="split-actions">
+            <button id="buy-one" type="button" class="secondary" disabled>Comprar 1 unidade</button>
+            <button id="restock" type="button" class="secondary" disabled>Repor 1 unidade</button>
+          </div>
+          <p id="action-status" class="action-status" role="status"></p>
+        </section>
+
+        <section class="panel" aria-labelledby="results-heading">
+          <h2 id="results-heading">Resultado das tentativas</h2>
+          <p id="round-summary" class="round-summary" aria-live="polite">Prepare um cenário para começar.</p>
+          <ol id="attempts" class="attempts"></ol>
+        </section>
+      </div>
+
+      <section class="panel history" aria-labelledby="history-heading">
+        <h2 id="history-heading">Pedidos do produto</h2>
+        <p id="history-empty" class="round-summary">Selecione um produto para ver os pedidos.</p>
+        <div id="history-table" class="table-wrap" hidden>
+          <table>
+            <thead><tr><th scope="col">Pedido</th><th scope="col">Unidades</th><th scope="col">Registrado em</th></tr></thead>
+            <tbody id="order-list"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

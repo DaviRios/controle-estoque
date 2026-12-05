@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soft UI design"
+  short_description: "Apply the project's approved Soft UI style"
+  default_prompt: "Use $neumorphism-design for a change to the project's Soft UI."

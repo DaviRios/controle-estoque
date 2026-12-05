@@ -1,0 +1,8 @@
+[mcp_servers.example]
+command = "node"
+args = ["./tools/example-mcp-server.mjs"]
+enabled = false
+enabled_tools = ["list_items"]
+default_tools_approval_mode = "prompt"
+startup_timeout_sec = 15
+tool_timeout_sec = 60

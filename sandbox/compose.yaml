@@ -1,0 +1,21 @@
+services:
+  inspect:
+    image: ${AI_SANDBOX_IMAGE:-alpine:3.22}
+    pull_policy: never
+    user: "65534:65534"
+    working_dir: /workspace
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: ["/tmp:rw,noexec,nosuid,nodev,mode=1777,size=64m"]
+    environment:
+      HOME: /tmp
+    volumes:
+      - type: bind
+        source: ${AI_SANDBOX_SOURCE:?Set AI_SANDBOX_SOURCE to a clean checkout}
+        target: /workspace
+        read_only: true
+        bind:
+          create_host_path: false
+    command: ["sh"]

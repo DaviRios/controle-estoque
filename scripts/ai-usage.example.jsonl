@@ -1,0 +1,1 @@
+{"schemaVersion":1,"runId":"example","recordedAt":"2026-01-01T00:00:00.000Z","model":{"inputTokens":320,"outputTokens":150},"tools":[{"name":"rg","calls":1,"outputTokens":60}],"retrieval":{"returnedItems":2,"reusedItems":1,"repeatedAfterCompactionItems":0},"compactions":0,"outcome":{"status":"completed"},"verification":{"failures":0}}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Run roadmap"
+  short_description: "Execute an approved ordered backlog"
+  default_prompt: "Use $run-roadmap to execute the approved queue."
+policy:
+  allow_implicit_invocation: false
